@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Company search</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <h1>Find a company</h1>
+    <p class="lead">Search 600 sample companies by name, old name or company number. Spelling does not have to be exact.</p>
+
+    <form id="form" role="search">
+      <label for="q">Company name or number</label>
+      <input id="q" type="search" maxlength="150" autocomplete="off" spellcheck="false" placeholder="e.g. Manthan Logistics">
+      <div class="filters">
+        <div><label for="state">State</label><select id="state"><option value="">All states</option></select></div>
+        <div><label for="status">Status</label><select id="status"><option value="">All statuses</option></select></div>
+      </div>
+    </form>
+
+    <p class="examples">Try:
+      <button type="button" data-q="Vasundra Packging">a misspelt name</button>
+      <button type="button" data-q="Everline Foods">an old name</button>
+      <button type="button" data-q="U63241UP2023PTC100000">a company number</button>
+    </p>
+
+    <p id="summary" role="status">Loading companies…</p>
+    <ul id="results"></ul>
+    <button type="button" id="more" hidden>Show more</button>
+  </main>
+  <script src="search.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
